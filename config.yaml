@@ -1,0 +1,13 @@
+paths:
+  raw_dir: data/raw
+  text_dir: data/interim/text
+  chunks_path: data/processed/chunks.jsonl
+  classic_index_dir: indexes/classic
+
+classic:
+  stopwords: true
+  stemming: false
+  title_boost: 2.0
+  proximity_window: 8
+  chunk_target_tokens: 180
+  chunk_overlap: 30

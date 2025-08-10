@@ -1,0 +1,5 @@
+pyproject.toml
+src/ai_mini_search.egg-info/PKG-INFO
+src/ai_mini_search.egg-info/SOURCES.txt
+src/ai_mini_search.egg-info/dependency_links.txt
+src/ai_mini_search.egg-info/top_level.txt
